@@ -39,3 +39,4 @@ To use the created XCFramework in a project follow these steps:
 
 # References
 * Binary Frameworks in Swift [developer.apple.com/videos/play/wwdc2019/416](https://developer.apple.com/videos/play/wwdc2019/416)
+* https://developer.apple.com/documentation/xcode/creating-a-multi-platform-binary-framework-bundle
