@@ -1,1 +1,1 @@
-Welcome to the Apple-Frameworks wiki!
+[How to create XCFrameworks](How to create XCFrameworks)
