@@ -37,5 +37,5 @@ To use the created XCFramework in a project follow these steps:
 * In the file where you want to use the framework add `import FoodItem` and start using the FoodItem in your project. 
 * The project should build and run on both simulator and device. 
 
-# References:
+# References
 * Binary Frameworks in Swift [developer.apple.com/videos/play/wwdc2019/416](https://developer.apple.com/videos/play/wwdc2019/416)
