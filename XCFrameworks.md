@@ -31,6 +31,14 @@ public struct FoodItem: Decodable {
 
 `xcodebuild -create-xcframework -framework FoodItem-iphoneos.xcarchive/Products/Library/Frameworks/FoodItem.framework -framework FoodItem-iphonesimulator.xcarchive/Products/Library/Frameworks/FoodItem.framework -output FoodItem.xcframework`
 
+# Verify the architectures a binary supports
+You can run the following commands to verify the architectures your framework supoprts
+
+`file FoodItem.xcframework/ios-arm64/FoodItem.framework/FoodItem`
+
+`file FoodItem.xcframework/ios-arm64_x86_64-simulator/FoodItem.framework/FoodItem`
+
+
 # Use the XCFramework
 To use the created XCFramework in a project follow these steps:
 * In a new or existing project drag the .xcframework file into project target's "Frameworks, Libraries, and Embedded Content". 
