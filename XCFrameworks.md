@@ -1,3 +1,5 @@
+# Create an XCFramework
+
 Here are the steps to create an XCFramework:
 
 * In Xcode start by creating a new Project
@@ -28,6 +30,12 @@ public struct FoodItem: Decodable {
 * In the terminal in the folder where you created the archives run the following which will bundles the two archives to create an XCFramework:
 
 `xcodebuild -create-xcframework -framework FoodItem-iphoneos.xcarchive/Products/Library/Frameworks/FoodItem.framework -framework FoodItem-iphonesimulator.xcarchive/Products/Library/Frameworks/FoodItem.framework -output FoodItem.xcframework`
+
+# Use the XCFramework
+To use the created XCFramework in a project follow these steps:
+* In a new or existing project drag the .xcframework file into project target's "Frameworks, Libraries, and Embedded Content". 
+* In the file where you want to use the framework add `import FoodItem` and start using the FoodItem in your project. 
+* The project should build and run on both simulator and device. 
 
 # References:
 * Binary Frameworks in Swift [developer.apple.com/videos/play/wwdc2019/416](https://developer.apple.com/videos/play/wwdc2019/416)
