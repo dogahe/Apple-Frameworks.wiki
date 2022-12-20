@@ -27,6 +27,12 @@ public struct FoodItem: Decodable {
 
 `xcodebuild archive -scheme FoodItem -archivePath ~/Developer/FoodItemArchives/FoodItem-iphoneos.xcarchive -sdk iphoneos SKIP_INSTALL=NO`
 
+or alternatively by using `-destination` flag which is the recommended flag rather than `-arch` and `-sdk`.
+
+`xcodebuild archive -scheme FoodItem -destination "generic/platform=iOS" -archivePath ~/Developer/FoodItemArchives/FoodItem-iOS.xcarchive SKIP_INSTALL=NO`
+
+`xcodebuild archive -scheme FoodItem -destination "generic/platform=iOS Simulator" -archivePath ~/Developer/FoodItemArchives/FoodItem-iOS_Simulator.xcarchive SKIP_INSTALL=NO`
+
 * In the terminal in the folder where you created the archives run the following which will bundles the two archives to create an XCFramework:
 
 `xcodebuild -create-xcframework -framework FoodItem-iphoneos.xcarchive/Products/Library/Frameworks/FoodItem.framework -framework FoodItem-iphonesimulator.xcarchive/Products/Library/Frameworks/FoodItem.framework -output FoodItem.xcframework`
