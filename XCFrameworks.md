@@ -31,6 +31,10 @@ public struct FoodItem: Decodable {
 
 `xcodebuild -create-xcframework -framework FoodItem-iphoneos.xcarchive/Products/Library/Frameworks/FoodItem.framework -framework FoodItem-iphonesimulator.xcarchive/Products/Library/Frameworks/FoodItem.framework -output FoodItem.xcframework`
 
+or alternatively
+
+`xcodebuild -create-xcframework -archive FoodItem-iphoneos.xcarchive -framework FoodItem.framework -archive FoodItem-iphonesimulator.xcarchive -framework FoodItem.framework -output FoodItem.xcframework`
+
 # Verify the architectures a binary supports
 You can run the following commands to verify the architectures your framework supoprts
 
