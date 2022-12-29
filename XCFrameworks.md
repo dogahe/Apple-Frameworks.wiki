@@ -23,15 +23,17 @@ public struct FoodItem: Decodable {
 * In the project Target Build Settings set "Build Libraries for Distribution" to YES. 
 * In the terminal in the folder where .xcodeproj of the framework is run the following which will create archives for iOS simulators and devices:
 
-`xcodebuild archive -scheme FoodItem -archivePath ~/Developer/FoodItemArchives/FoodItem-iphonesimulator.xcarchive -sdk iphonesimulator SKIP_INSTALL=NO`
+`xcodebuild archive -scheme FoodItem -archivePath ~/Developer/FoodItemArchives/FoodItem-iOS_Simulator.xcarchive -sdk iphonesimulator SKIP_INSTALL=NO`
 
-`xcodebuild archive -scheme FoodItem -archivePath ~/Developer/FoodItemArchives/FoodItem-iphoneos.xcarchive -sdk iphoneos SKIP_INSTALL=NO`
+`xcodebuild archive -scheme FoodItem -archivePath ~/Developer/FoodItemArchives/FoodItem-iOS.xcarchive -sdk iphoneos SKIP_INSTALL=NO`
 
 or alternatively by using `-destination` flag which is the recommended flag rather than `-arch` and `-sdk`.
 
 `xcodebuild archive -scheme FoodItem -destination "generic/platform=iOS" -archivePath ~/Developer/FoodItemArchives/FoodItem-iOS.xcarchive SKIP_INSTALL=NO`
 
 `xcodebuild archive -scheme FoodItem -destination "generic/platform=iOS Simulator" -archivePath ~/Developer/FoodItemArchives/FoodItem-iOS_Simulator.xcarchive SKIP_INSTALL=NO`
+
+`SKIP_INSTALL=NO` tells `xcodebuild archive` to store the framework in the resulting archive. 
 
 * In the terminal in the folder where you created the archives run the following which will bundles the two archives to create an XCFramework:
 
