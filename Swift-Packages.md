@@ -7,7 +7,7 @@ Please refer to https://developer.apple.com/documentation/xcode/creating-a-stand
 # Use the Swift Package in a Project
 * In Xcode go to File > Add Package...
 * Type in the URL of the GitHub repository, in the above example: https://github.com/dogahe/FoodNStuff and select a dependency rule on version or branch. 
-* Import FoodNStuff in any file that you need to use. 
+* `Import FoodNStuff` in any file that you need to use. 
 
 # References
 * Getting to Know Swift Package Manager: https://developer.apple.com/videos/play/wwdc2018/411
