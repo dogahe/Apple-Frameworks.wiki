@@ -27,7 +27,9 @@ Here are the steps to distribute a binary framework as a Swift Package. Refer to
         )
 ```
 * Or you can zip the binary framework (XCFramework) and upload it to your server or GitHub release folder.
-  * You need to calculate the checksum. 
+  * To calculate the checksum: After zipping the the binary framework (XCFramework) copy it to the folder that contains Package.swift and then run `swift package compute-checksum FoodItem.xcframework.zip`. Or you can run this command in the absence of Package.swift `shasum -a 256 FoodItem.xcframework.zip | sed 's/ .*//'` 
+
+
 
 # References
 * Getting to Know Swift Package Manager: https://developer.apple.com/videos/play/wwdc2018/411
