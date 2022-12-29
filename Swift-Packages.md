@@ -11,11 +11,23 @@ Please refer to https://developer.apple.com/documentation/xcode/creating-a-stand
 
 # Distributing Binary Frameworks as Swift Packages
 To bring a quote from https://developer.apple.com/documentation/xcode/distributing-binary-frameworks-as-swift-packages"
+
+```
 Creating a Swift package to organize and share your code makes source files available to developers who use the Swift package as a package dependency. However, you may need to make your code available as binaries to protect your intellectual property — for example, if you’re developing proprietary, closed-source libraries.
+```
 
 Here are the steps to distribute a binary framework as a Swift Package. Refer to the above link for details:
 * Follow the steps from the previous section to create a Swift package. 
-
+* Follow the steps https://github.com/dogahe/Apple-Frameworks/wiki/XCFrameworks to create a binary framework (XCFramework) of what you would like to distribute.
+* Now you can use the following in Package.Swift to use this binary framework 
+```
+.binaryTarget(
+            name: "SomeLocalBinaryPackage",
+            path: "path/to/some.xcframework"
+        )
+```
+* Or you can zip the binary framework (XCFramework) and upload it to your server or GitHub release folder.
+  * You need to calculate the checksum. 
 
 # References
 * Getting to Know Swift Package Manager: https://developer.apple.com/videos/play/wwdc2018/411
