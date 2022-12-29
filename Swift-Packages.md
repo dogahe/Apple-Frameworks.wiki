@@ -38,3 +38,4 @@ Here are the steps to distribute a binary framework as a Swift Package. Refer to
 * Adopting Swift Packages in Xcode: https://developer.apple.com/videos/play/wwdc2019/408/
 * Swift packages: Resources and localization: https://developer.apple.com/videos/play/wwdc2020/10169
 * https://developer.apple.com/documentation/xcode/creating-a-standalone-swift-package-with-xcode
+* https://developer.apple.com/documentation/xcode/distributing-binary-frameworks-as-swift-packages
