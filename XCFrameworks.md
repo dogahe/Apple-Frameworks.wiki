@@ -41,7 +41,7 @@ or alternatively by using `-destination` flag which is the recommended flag rath
 
 or alternatively
 
-`xcodebuild -create-xcframework -archive FoodItem-iphoneos.xcarchive -framework FoodItem.framework -archive FoodItem-iphonesimulator.xcarchive -framework FoodItem.framework -output FoodItem.xcframework`
+`xcodebuild -create-xcframework -archive FoodItem-iOS.xcarchive -framework FoodItem.framework -archive FoodItem-iOS_Simulator.xcarchive -framework FoodItem.framework -output FoodItem.xcframework`
 
 # Verify the architectures a binary supports
 You can run the following commands to verify the architectures your framework supoprts
