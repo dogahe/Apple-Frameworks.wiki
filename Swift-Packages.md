@@ -1,4 +1,5 @@
 # Create a Swift Package
+Please refer to https://developer.apple.com/documentation/xcode/creating-a-standalone-swift-package-with-xcode for details. 
 * You can create a Swift package either in terminal by running `swift package init` or in Xcode by doing File > New > Package ...
 * After the template is created you can add your own files into the package. 
 
