@@ -1,5 +1,12 @@
 # Create an XCFramework
 
+Here is a good reference about XCFramework: Binary Frameworks in Swift [developer.apple.com/videos/play/wwdc2019/416](https://developer.apple.com/videos/play/wwdc2019/416)
+
+Some key takeaways from this video are:
+* XCFramework is the new way of distributing binary (libraries) frameworks if you cannot ship your source code. 
+* With XCFramework, not only can you bundle up frameworks, you can also bundle up static libraries, and their corresponding headers. 
+* XCFrameworks support binary distribution of Swift and C based code. 
+
 Here are the steps to create an XCFramework:
 
 * In Xcode start by creating a new Project
