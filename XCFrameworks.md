@@ -37,7 +37,7 @@ or alternatively by using `-destination` flag which is the recommended flag rath
 
 * In the terminal in the folder where you created the archives run the following which will bundles the two archives to create an XCFramework:
 
-`xcodebuild -create-xcframework -framework FoodItem-iphoneos.xcarchive/Products/Library/Frameworks/FoodItem.framework -framework FoodItem-iphonesimulator.xcarchive/Products/Library/Frameworks/FoodItem.framework -output FoodItem.xcframework`
+`xcodebuild -create-xcframework -framework FoodItem-iOS.xcarchive/Products/Library/Frameworks/FoodItem.framework -framework FoodItem-iOS_Simulator.xcarchive/Products/Library/Frameworks/FoodItem.framework -output FoodItem.xcframework`
 
 or alternatively
 
