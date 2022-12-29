@@ -9,6 +9,14 @@ Please refer to https://developer.apple.com/documentation/xcode/creating-a-stand
 * Type in the URL of the GitHub repository, in the above example: https://github.com/dogahe/FoodNStuff and select a dependency rule on version or branch. 
 * `Import FoodNStuff` in any file that you need to use. 
 
+# Distributing Binary Frameworks as Swift Packages
+To bring a quote from https://developer.apple.com/documentation/xcode/distributing-binary-frameworks-as-swift-packages"
+Creating a Swift package to organize and share your code makes source files available to developers who use the Swift package as a package dependency. However, you may need to make your code available as binaries to protect your intellectual property — for example, if you’re developing proprietary, closed-source libraries.
+
+Here are the steps to distribute a binary framework as a Swift Package. Refer to the above link for details:
+* Follow the steps from the previous section to create a Swift package. 
+
+
 # References
 * Getting to Know Swift Package Manager: https://developer.apple.com/videos/play/wwdc2018/411
 * Creating Swift Packages: https://developer.apple.com/videos/play/wwdc2019/410
